@@ -1,0 +1,12 @@
+{
+  "schema_version": "1",
+  "model_id": "wisdom-keep-v0",
+  "deck_size": 40,
+  "target_card_copies": 3,
+  "opening_hand_size": 4,
+  "opening_target_count": 1,
+  "normal_draws": 1,
+  "keep_effect_draws": 1,
+  "redraw_play_target": false
+}
+

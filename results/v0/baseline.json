@@ -1,0 +1,156 @@
+{
+  "command": "/Users/wagasode/Documents/GitHub/wagasode/wizdom_keep_sim/src/wisdom_keep_sim/__main__.py run --config configs/v0.json --trials 1000000 --seed 20260820 --revision 0580e1e1f4924c37acf749c1e6c242634ecebf6c --output results/v0/baseline.json",
+  "config": {
+    "deck_size": 40,
+    "keep_effect_draws": 1,
+    "model_id": "wisdom-keep-v0",
+    "normal_draws": 1,
+    "opening_hand_size": 4,
+    "opening_target_count": 1,
+    "redraw_play_target": false,
+    "schema_version": "1",
+    "target_card_copies": 3
+  },
+  "config_sha256": "5879cca09e79aea8d09716024670c1d1471a0a4f71986d7c1d485658e084b64c",
+  "difference_from_exact": {
+    "keep": {
+      "0": 3.6809523809577804e-05,
+      "1": -1.550793650793858e-05,
+      "2": -2.13015873015874e-05
+    },
+    "redraw": {
+      "0": -0.00023274074074064455,
+      "1": 0.00017316049382715137,
+      "2": 5.958024691358034e-05
+    }
+  },
+  "exact": {
+    "keep": {
+      "0": {
+        "fraction": "187/210",
+        "rate": 0.8904761904761904
+      },
+      "1": {
+        "fraction": "34/315",
+        "rate": 0.10793650793650794
+      },
+      "2": {
+        "fraction": "1/630",
+        "rate": 0.0015873015873015873
+      }
+    },
+    "redraw": {
+      "0": {
+        "fraction": "187/216",
+        "rate": 0.8657407407407407
+      },
+      "1": {
+        "fraction": "85/648",
+        "rate": 0.13117283950617284
+      },
+      "2": {
+        "fraction": "1/324",
+        "rate": 0.0030864197530864196
+      }
+    }
+  },
+  "generated_at_utc": "2026-08-20T06:56:00.619916+00:00",
+  "implementation_revision": "0580e1e1f4924c37acf749c1e6c242634ecebf6c",
+  "limitations": [
+    "実戦勝率または普遍的なマリガン正解を示すものではない",
+    "対面、先後差、スペルブースト、2ターン目以降を扱わない",
+    "初手に対象カードがちょうど1枚ある条件付きモデルである"
+  ],
+  "model_id": "wisdom-keep-v0",
+  "monte_carlo": {
+    "keep": {
+      "non_target_ids_seen": {
+        "3": 1566,
+        "4": 107921,
+        "5": 890513
+      },
+      "target_cards_at_end": {
+        "0": {
+          "count": 890513,
+          "rate": 0.890513,
+          "wilson_95": [
+            0.8898995019103693,
+            0.8911234978219393
+          ]
+        },
+        "1": {
+          "count": 107921,
+          "rate": 0.107921,
+          "wilson_95": [
+            0.10731436662922582,
+            0.10853064566986849
+          ]
+        },
+        "2": {
+          "count": 1566,
+          "rate": 0.001566,
+          "wilson_95": [
+            0.0014903908589281643,
+            0.0016454385537329724
+          ]
+        }
+      },
+      "target_ids_seen": {
+        "1": 890513,
+        "2": 107921,
+        "3": 1566
+      },
+      "target_playable_rate": 1.0,
+      "target_played_rate": 1.0,
+      "trials": 1000000,
+      "unspent_target_rate": 0.109487
+    },
+    "redraw": {
+      "non_target_ids_seen": {
+        "3": 3146,
+        "4": 131346,
+        "5": 865508
+      },
+      "target_cards_at_end": {
+        "0": {
+          "count": 865508,
+          "rate": 0.865508,
+          "wilson_95": [
+            0.864837894904903,
+            0.8661752969380233
+          ]
+        },
+        "1": {
+          "count": 131346,
+          "rate": 0.131346,
+          "wilson_95": [
+            0.1306853824776498,
+            0.1320094498497901
+          ]
+        },
+        "2": {
+          "count": 3146,
+          "rate": 0.003146,
+          "wilson_95": [
+            0.0030381324739810704,
+            0.003257684799716825
+          ]
+        }
+      },
+      "target_ids_seen": {
+        "1": 892040,
+        "2": 106348,
+        "3": 1612
+      },
+      "target_playable_rate": 0.134492,
+      "target_played_rate": 0.0,
+      "trials": 1000000,
+      "unspent_target_rate": 0.134492
+    }
+  },
+  "package_version": "0.1.0",
+  "python_version": "3.13.1",
+  "schema_version": "1",
+  "seed": 20260820,
+  "trials_per_strategy": 1000000
+}
