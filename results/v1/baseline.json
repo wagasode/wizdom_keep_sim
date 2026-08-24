@@ -1,0 +1,1091 @@
+{
+  "command": "/private/tmp/wizdom_keep_sim-issue-3/src/wisdom_keep_sim/__main__.py run --config configs/v1.json --trials 1000000 --seed 20260824 --revision 14a484d7e06af1930e9f552340c0dc93f297c096 --output results/v1/baseline.json",
+  "config": {
+    "deck_size": 40,
+    "keep_effect_draws": 1,
+    "kept_non_target_counts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "kept_target_count": 1,
+    "model_id": "wisdom-keep-v1",
+    "normal_draws": 1,
+    "opening_hand_size": 4,
+    "opening_target_counts": [
+      1,
+      2,
+      3
+    ],
+    "schema_version": "1",
+    "target_card_copies": 3
+  },
+  "config_sha256": "3a3bf690d0e7d66474602dfd990b884ea4675e8d21597d9c6c2606eb7c4280c5",
+  "difference_from_exact": {
+    "opening_target_1__kept_non_target_0": {
+      "exchange_target_hit": -9.761904761901308e-06,
+      "target_cards_at_end": {
+        "0": 0.00033714512471649805,
+        "1": -0.0003497717309145776,
+        "2": 1.2626606198034435e-05
+      },
+      "target_drawn_through_turn_one": -0.00033714512471655356,
+      "unspent_target": -0.00033714512471655356
+    },
+    "opening_target_1__kept_non_target_1": {
+      "exchange_target_hit": 0.0004271904761904699,
+      "target_cards_at_end": {
+        "0": -0.0008388458049887193,
+        "1": 0.0008190743260267086,
+        "2": 1.977147896195519e-05
+      },
+      "target_drawn_through_turn_one": 0.0008388458049886638,
+      "unspent_target": 0.0008388458049886638
+    },
+    "opening_target_1__kept_non_target_2": {
+      "exchange_target_hit": -0.00018855555555555292,
+      "target_cards_at_end": {
+        "0": 0.00018170899470904,
+        "1": -0.00016817107583774749,
+        "2": -1.3537918871252622e-05
+      },
+      "target_drawn_through_turn_one": -0.0001817089947089845,
+      "unspent_target": -0.0001817089947089845
+    },
+    "opening_target_1__kept_non_target_3": {
+      "exchange_target_hit": 0.0,
+      "target_cards_at_end": {
+        "0": 7.980952380959305e-05,
+        "1": -4.350793650793883e-05,
+        "2": -3.630158730158722e-05
+      },
+      "target_drawn_through_turn_one": -7.980952380952366e-05,
+      "unspent_target": -7.980952380952366e-05
+    },
+    "opening_target_2__kept_non_target_0": {
+      "exchange_target_hit": 5.066666666667108e-05,
+      "target_cards_at_end": {
+        "0": -5.7841269841207854e-05,
+        "1": 4.973544973640998e-07,
+        "2": 5.734391534391488e-05
+      },
+      "target_drawn_through_turn_one": 5.7841269841263365e-05,
+      "unspent_target": 5.7841269841263365e-05
+    },
+    "opening_target_2__kept_non_target_1": {
+      "exchange_target_hit": 2.944444444444999e-05,
+      "target_cards_at_end": {
+        "0": -0.00048029100529101143,
+        "1": 0.0004888289241622712,
+        "2": -8.537918871251958e-06
+      },
+      "target_drawn_through_turn_one": 0.00048029100529101143,
+      "unspent_target": 0.00048029100529101143
+    },
+    "opening_target_2__kept_non_target_2": {
+      "exchange_target_hit": 0.00018722222222222404,
+      "target_cards_at_end": {
+        "0": -0.00038874074074068954,
+        "1": 0.00041816049382717435,
+        "2": -2.941975308641976e-05
+      },
+      "target_drawn_through_turn_one": 0.0003887407407407173,
+      "unspent_target": 0.0003887407407407173
+    },
+    "opening_target_3__kept_non_target_0": {
+      "exchange_target_hit": 0.0,
+      "target_cards_at_end": {
+        "0": 0.000531809523809601,
+        "1": -0.0005365079365079461,
+        "2": 4.698412698412799e-06
+      },
+      "target_drawn_through_turn_one": -0.0005318095238095177,
+      "unspent_target": -0.0005318095238095177
+    },
+    "opening_target_3__kept_non_target_1": {
+      "exchange_target_hit": 0.0,
+      "target_cards_at_end": {
+        "0": 0.00013380952380959155,
+        "1": -0.00011150793650793744,
+        "2": -2.2301587301587315e-05
+      },
+      "target_drawn_through_turn_one": -0.00013380952380952216,
+      "unspent_target": -0.00013380952380952216
+    }
+  },
+  "exact": {
+    "opening_target_1__kept_non_target_0": {
+      "exchange_target_hit": {
+        "fraction": "17/105",
+        "rate": 0.1619047619047619
+      },
+      "scenario": {
+        "kept_non_target_count": 0,
+        "opening_target_count": 1,
+        "returned_non_target_count": 3,
+        "returned_target_count": 0,
+        "returned_total_count": 3
+      },
+      "target_cards_at_end": {
+        "0": {
+          "fraction": "8228/11025",
+          "rate": 0.7463038548752835
+        },
+        "1": {
+          "fraction": "31603/132300",
+          "rate": 0.2388737717309146
+        },
+        "2": {
+          "fraction": "1961/132300",
+          "rate": 0.014822373393801965
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "fraction": "2797/11025",
+        "rate": 0.25369614512471655
+      },
+      "unspent_target": {
+        "fraction": "2797/11025",
+        "rate": 0.25369614512471655
+      }
+    },
+    "opening_target_1__kept_non_target_1": {
+      "exchange_target_hit": {
+        "fraction": "23/210",
+        "rate": 0.10952380952380952
+      },
+      "scenario": {
+        "kept_non_target_count": 1,
+        "opening_target_count": 1,
+        "returned_non_target_count": 2,
+        "returned_target_count": 0,
+        "returned_total_count": 2
+      },
+      "target_cards_at_end": {
+        "0": {
+          "fraction": "34969/44100",
+          "rate": 0.7929478458049887
+        },
+        "1": {
+          "fraction": "19652/99225",
+          "rate": 0.1980549256739733
+        },
+        "2": {
+          "fraction": "3571/396900",
+          "rate": 0.008997228521038046
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "fraction": "9131/44100",
+        "rate": 0.20705215419501133
+      },
+      "unspent_target": {
+        "fraction": "9131/44100",
+        "rate": 0.20705215419501133
+      }
+    },
+    "opening_target_1__kept_non_target_2": {
+      "exchange_target_hit": {
+        "fraction": "1/18",
+        "rate": 0.05555555555555555
+      },
+      "scenario": {
+        "kept_non_target_count": 2,
+        "opening_target_count": 1,
+        "returned_non_target_count": 1,
+        "returned_target_count": 0,
+        "returned_total_count": 1
+      },
+      "target_cards_at_end": {
+        "0": {
+          "fraction": "3179/3780",
+          "rate": 0.841005291005291
+        },
+        "1": {
+          "fraction": "1751/11340",
+          "rate": 0.15440917107583774
+        },
+        "2": {
+          "fraction": "13/2835",
+          "rate": 0.004585537918871252
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "fraction": "601/3780",
+        "rate": 0.158994708994709
+      },
+      "unspent_target": {
+        "fraction": "601/3780",
+        "rate": 0.158994708994709
+      }
+    },
+    "opening_target_1__kept_non_target_3": {
+      "exchange_target_hit": {
+        "fraction": "0/1",
+        "rate": 0.0
+      },
+      "scenario": {
+        "kept_non_target_count": 3,
+        "opening_target_count": 1,
+        "returned_non_target_count": 0,
+        "returned_target_count": 0,
+        "returned_total_count": 0
+      },
+      "target_cards_at_end": {
+        "0": {
+          "fraction": "187/210",
+          "rate": 0.8904761904761904
+        },
+        "1": {
+          "fraction": "34/315",
+          "rate": 0.10793650793650794
+        },
+        "2": {
+          "fraction": "1/630",
+          "rate": 0.0015873015873015873
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "fraction": "23/210",
+        "rate": 0.10952380952380952
+      },
+      "unspent_target": {
+        "fraction": "23/210",
+        "rate": 0.10952380952380952
+      }
+    },
+    "opening_target_2__kept_non_target_0": {
+      "exchange_target_hit": {
+        "fraction": "1/12",
+        "rate": 0.08333333333333333
+      },
+      "scenario": {
+        "kept_non_target_count": 0,
+        "opening_target_count": 2,
+        "returned_non_target_count": 2,
+        "returned_target_count": 1,
+        "returned_total_count": 3
+      },
+      "target_cards_at_end": {
+        "0": {
+          "fraction": "2057/2520",
+          "rate": 0.8162698412698413
+        },
+        "1": {
+          "fraction": "1343/7560",
+          "rate": 0.17764550264550263
+        },
+        "2": {
+          "fraction": "23/3780",
+          "rate": 0.006084656084656085
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "fraction": "463/2520",
+        "rate": 0.18373015873015874
+      },
+      "unspent_target": {
+        "fraction": "463/2520",
+        "rate": 0.18373015873015874
+      }
+    },
+    "opening_target_2__kept_non_target_1": {
+      "exchange_target_hit": {
+        "fraction": "1/18",
+        "rate": 0.05555555555555555
+      },
+      "scenario": {
+        "kept_non_target_count": 1,
+        "opening_target_count": 2,
+        "returned_non_target_count": 1,
+        "returned_target_count": 1,
+        "returned_total_count": 2
+      },
+      "target_cards_at_end": {
+        "0": {
+          "fraction": "3179/3780",
+          "rate": 0.841005291005291
+        },
+        "1": {
+          "fraction": "1751/11340",
+          "rate": 0.15440917107583774
+        },
+        "2": {
+          "fraction": "13/2835",
+          "rate": 0.004585537918871252
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "fraction": "601/3780",
+        "rate": 0.158994708994709
+      },
+      "unspent_target": {
+        "fraction": "601/3780",
+        "rate": 0.158994708994709
+      }
+    },
+    "opening_target_2__kept_non_target_2": {
+      "exchange_target_hit": {
+        "fraction": "1/36",
+        "rate": 0.027777777777777776
+      },
+      "scenario": {
+        "kept_non_target_count": 2,
+        "opening_target_count": 2,
+        "returned_non_target_count": 0,
+        "returned_target_count": 1,
+        "returned_total_count": 1
+      },
+      "target_cards_at_end": {
+        "0": {
+          "fraction": "187/216",
+          "rate": 0.8657407407407407
+        },
+        "1": {
+          "fraction": "85/648",
+          "rate": 0.13117283950617284
+        },
+        "2": {
+          "fraction": "1/324",
+          "rate": 0.0030864197530864196
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "fraction": "29/216",
+        "rate": 0.13425925925925927
+      },
+      "unspent_target": {
+        "fraction": "29/216",
+        "rate": 0.13425925925925927
+      }
+    },
+    "opening_target_3__kept_non_target_0": {
+      "exchange_target_hit": {
+        "fraction": "0/1",
+        "rate": 0.0
+      },
+      "scenario": {
+        "kept_non_target_count": 0,
+        "opening_target_count": 3,
+        "returned_non_target_count": 1,
+        "returned_target_count": 2,
+        "returned_total_count": 3
+      },
+      "target_cards_at_end": {
+        "0": {
+          "fraction": "187/210",
+          "rate": 0.8904761904761904
+        },
+        "1": {
+          "fraction": "34/315",
+          "rate": 0.10793650793650794
+        },
+        "2": {
+          "fraction": "1/630",
+          "rate": 0.0015873015873015873
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "fraction": "23/210",
+        "rate": 0.10952380952380952
+      },
+      "unspent_target": {
+        "fraction": "23/210",
+        "rate": 0.10952380952380952
+      }
+    },
+    "opening_target_3__kept_non_target_1": {
+      "exchange_target_hit": {
+        "fraction": "0/1",
+        "rate": 0.0
+      },
+      "scenario": {
+        "kept_non_target_count": 1,
+        "opening_target_count": 3,
+        "returned_non_target_count": 0,
+        "returned_target_count": 2,
+        "returned_total_count": 2
+      },
+      "target_cards_at_end": {
+        "0": {
+          "fraction": "187/210",
+          "rate": 0.8904761904761904
+        },
+        "1": {
+          "fraction": "34/315",
+          "rate": 0.10793650793650794
+        },
+        "2": {
+          "fraction": "1/630",
+          "rate": 0.0015873015873015873
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "fraction": "23/210",
+        "rate": 0.10952380952380952
+      },
+      "unspent_target": {
+        "fraction": "23/210",
+        "rate": 0.10952380952380952
+      }
+    }
+  },
+  "generated_at_utc": "2026-08-24T08:08:00.900703+00:00",
+  "implementation_revision": "14a484d7e06af1930e9f552340c0dc93f297c096",
+  "limitations": [
+    "実戦勝率または普遍的なマリガン正解を示すものではない",
+    "初手に知恵が1枚以上ある条件付きモデルで、初手0枚は扱わない",
+    "非知恵カードの種類や価値を区別しない",
+    "対面、先後差、スペルブースト、2ターン目以降を扱わない",
+    "初手知恵枚数が異なるシナリオを総合集計しない"
+  ],
+  "model_id": "wisdom-keep-v1",
+  "monte_carlo": {
+    "opening_target_1__kept_non_target_0": {
+      "exchange_target_hit": {
+        "count": 161895,
+        "rate": 0.161895,
+        "wilson_95": [
+          0.16117433755264773,
+          0.1626182600702428
+        ]
+      },
+      "non_target_ids_seen": {
+        "4": 19,
+        "5": 2231,
+        "6": 49302,
+        "7": 329814,
+        "8": 618634
+      },
+      "scenario": {
+        "kept_non_target_count": 0,
+        "opening_target_count": 1,
+        "returned_non_target_count": 3,
+        "returned_target_count": 0,
+        "returned_total_count": 3
+      },
+      "scenario_seed": 20260824,
+      "target_cards_at_end": {
+        "0": {
+          "count": 746641,
+          "rate": 0.746641,
+          "wilson_95": [
+            0.7457875972518282,
+            0.7474925078329611
+          ]
+        },
+        "1": {
+          "count": 238524,
+          "rate": 0.238524,
+          "wilson_95": [
+            0.23768970590469649,
+            0.2393603029861597
+          ]
+        },
+        "2": {
+          "count": 14835,
+          "rate": 0.014835,
+          "wilson_95": [
+            0.014599912511709293,
+            0.015073814956709276
+          ]
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "count": 253359,
+        "rate": 0.253359,
+        "wilson_95": [
+          0.252507492167039,
+          0.25421240274817186
+        ]
+      },
+      "target_ids_seen": {
+        "1": 746641,
+        "2": 238524,
+        "3": 14835
+      },
+      "trials": 1000000,
+      "unspent_target": {
+        "count": 253359,
+        "rate": 0.253359,
+        "wilson_95": [
+          0.252507492167039,
+          0.25421240274817186
+        ]
+      }
+    },
+    "opening_target_1__kept_non_target_1": {
+      "exchange_target_hit": {
+        "count": 109951,
+        "rate": 0.109951,
+        "wilson_95": [
+          0.10933936476915018,
+          0.11056563193368121
+        ]
+      },
+      "non_target_ids_seen": {
+        "3": 2,
+        "4": 714,
+        "5": 27066,
+        "6": 272123,
+        "7": 700095
+      },
+      "scenario": {
+        "kept_non_target_count": 1,
+        "opening_target_count": 1,
+        "returned_non_target_count": 2,
+        "returned_target_count": 0,
+        "returned_total_count": 2
+      },
+      "scenario_seed": 20260825,
+      "target_cards_at_end": {
+        "0": {
+          "count": 792109,
+          "rate": 0.792109,
+          "wilson_95": [
+            0.7913125283892227,
+            0.7929032273700091
+          ]
+        },
+        "1": {
+          "count": 198874,
+          "rate": 0.198874,
+          "wilson_95": [
+            0.198092831865666,
+            0.19965748165170444
+          ]
+        },
+        "2": {
+          "count": 9017,
+          "rate": 0.009017,
+          "wilson_95": [
+            0.008833603799431483,
+            0.009204168368030214
+          ]
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "count": 207891,
+        "rate": 0.207891,
+        "wilson_95": [
+          0.20709677262999093,
+          0.20868747161077728
+        ]
+      },
+      "target_ids_seen": {
+        "1": 792109,
+        "2": 198874,
+        "3": 9017
+      },
+      "trials": 1000000,
+      "unspent_target": {
+        "count": 207891,
+        "rate": 0.207891,
+        "wilson_95": [
+          0.20709677262999093,
+          0.20868747161077728
+        ]
+      }
+    },
+    "opening_target_1__kept_non_target_2": {
+      "exchange_target_hit": {
+        "count": 55367,
+        "rate": 0.055367,
+        "wilson_95": [
+          0.054920471280541464,
+          0.055816944785055514
+        ]
+      },
+      "non_target_ids_seen": {
+        "3": 77,
+        "4": 10558,
+        "5": 198097,
+        "6": 791268
+      },
+      "scenario": {
+        "kept_non_target_count": 2,
+        "opening_target_count": 1,
+        "returned_non_target_count": 1,
+        "returned_target_count": 0,
+        "returned_total_count": 1
+      },
+      "scenario_seed": 20260826,
+      "target_cards_at_end": {
+        "0": {
+          "count": 841187,
+          "rate": 0.841187,
+          "wilson_95": [
+            0.840469319523273,
+            0.8419020591751755
+          ]
+        },
+        "1": {
+          "count": 154241,
+          "rate": 0.154241,
+          "wilson_95": [
+            0.15353442929114838,
+            0.15495022713656784
+          ]
+        },
+        "2": {
+          "count": 4572,
+          "rate": 0.004572,
+          "wilson_95": [
+            0.004441666984389762,
+            0.004706139333509663
+          ]
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "count": 158813,
+        "rate": 0.158813,
+        "wilson_95": [
+          0.15809794082482462,
+          0.1595306804767271
+        ]
+      },
+      "target_ids_seen": {
+        "1": 841187,
+        "2": 154241,
+        "3": 4572
+      },
+      "trials": 1000000,
+      "unspent_target": {
+        "count": 158813,
+        "rate": 0.158813,
+        "wilson_95": [
+          0.15809794082482462,
+          0.1595306804767271
+        ]
+      }
+    },
+    "opening_target_1__kept_non_target_3": {
+      "exchange_target_hit": {
+        "count": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          4.235164736271502e-22,
+          3.841444063944942e-06
+        ]
+      },
+      "non_target_ids_seen": {
+        "3": 1551,
+        "4": 107893,
+        "5": 890556
+      },
+      "scenario": {
+        "kept_non_target_count": 3,
+        "opening_target_count": 1,
+        "returned_non_target_count": 0,
+        "returned_target_count": 0,
+        "returned_total_count": 0
+      },
+      "scenario_seed": 20260827,
+      "target_cards_at_end": {
+        "0": {
+          "count": 890556,
+          "rate": 0.890556,
+          "wilson_95": [
+            0.8899426071615774,
+            0.8911663922403671
+          ]
+        },
+        "1": {
+          "count": 107893,
+          "rate": 0.107893,
+          "wilson_95": [
+            0.10728643608918752,
+            0.10850257642502766
+          ]
+        },
+        "2": {
+          "count": 1551,
+          "rate": 0.001551,
+          "wilson_95": [
+            0.0014757622845203299,
+            0.001630067243384129
+          ]
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "count": 109444,
+        "rate": 0.109444,
+        "wilson_95": [
+          0.108833607759633,
+          0.1100573928384227
+        ]
+      },
+      "target_ids_seen": {
+        "1": 890556,
+        "2": 107893,
+        "3": 1551
+      },
+      "trials": 1000000,
+      "unspent_target": {
+        "count": 109444,
+        "rate": 0.109444,
+        "wilson_95": [
+          0.108833607759633,
+          0.1100573928384227
+        ]
+      }
+    },
+    "opening_target_2__kept_non_target_0": {
+      "exchange_target_hit": {
+        "count": 83384,
+        "rate": 0.083384,
+        "wilson_95": [
+          0.08284374397817898,
+          0.0839274568359413
+        ]
+      },
+      "non_target_ids_seen": {
+        "4": 408,
+        "5": 21897,
+        "6": 256282,
+        "7": 721413
+      },
+      "scenario": {
+        "kept_non_target_count": 0,
+        "opening_target_count": 2,
+        "returned_non_target_count": 2,
+        "returned_target_count": 1,
+        "returned_total_count": 3
+      },
+      "scenario_seed": 20260828,
+      "target_cards_at_end": {
+        "0": {
+          "count": 816212,
+          "rate": 0.816212,
+          "wilson_95": [
+            0.8154516697589732,
+            0.8169699008196062
+          ]
+        },
+        "1": {
+          "count": 177646,
+          "rate": 0.177646,
+          "wilson_95": [
+            0.17689811213083254,
+            0.1783963644788871
+          ]
+        },
+        "2": {
+          "count": 6142,
+          "rate": 0.006142,
+          "wilson_95": [
+            0.0059907539488993095,
+            0.006297040306865755
+          ]
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "count": 183788,
+        "rate": 0.183788,
+        "wilson_95": [
+          0.18303009918039387,
+          0.1845483302410269
+        ]
+      },
+      "target_ids_seen": {
+        "2": 865768,
+        "3": 134232
+      },
+      "trials": 1000000,
+      "unspent_target": {
+        "count": 183788,
+        "rate": 0.183788,
+        "wilson_95": [
+          0.18303009918039387,
+          0.1845483302410269
+        ]
+      }
+    },
+    "opening_target_2__kept_non_target_1": {
+      "exchange_target_hit": {
+        "count": 55585,
+        "rate": 0.055585,
+        "wilson_95": [
+          0.05513764071592746,
+          0.05603577367479991
+        ]
+      },
+      "non_target_ids_seen": {
+        "3": 83,
+        "4": 10418,
+        "5": 198162,
+        "6": 791337
+      },
+      "scenario": {
+        "kept_non_target_count": 1,
+        "opening_target_count": 2,
+        "returned_non_target_count": 1,
+        "returned_target_count": 1,
+        "returned_total_count": 2
+      },
+      "scenario_seed": 20260829,
+      "target_cards_at_end": {
+        "0": {
+          "count": 840525,
+          "rate": 0.840525,
+          "wilson_95": [
+            0.8398061130889144,
+            0.841241270695606
+          ]
+        },
+        "1": {
+          "count": 154898,
+          "rate": 0.154898,
+          "wilson_95": [
+            0.15419019629920594,
+            0.15560845508085286
+          ]
+        },
+        "2": {
+          "count": 4577,
+          "rate": 0.004577,
+          "wilson_95": [
+            0.004446595024788789,
+            0.004711211254696195
+          ]
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "count": 159475,
+        "rate": 0.159475,
+        "wilson_95": [
+          0.1587587293043941,
+          0.16019388691108571
+        ]
+      },
+      "target_ids_seen": {
+        "2": 891878,
+        "3": 108122
+      },
+      "trials": 1000000,
+      "unspent_target": {
+        "count": 159475,
+        "rate": 0.159475,
+        "wilson_95": [
+          0.1587587293043941,
+          0.16019388691108571
+        ]
+      }
+    },
+    "opening_target_2__kept_non_target_2": {
+      "exchange_target_hit": {
+        "count": 27965,
+        "rate": 0.027965,
+        "wilson_95": [
+          0.027643664563002712,
+          0.028289962029094742
+        ]
+      },
+      "non_target_ids_seen": {
+        "3": 3057,
+        "4": 131591,
+        "5": 865352
+      },
+      "scenario": {
+        "kept_non_target_count": 2,
+        "opening_target_count": 2,
+        "returned_non_target_count": 0,
+        "returned_target_count": 1,
+        "returned_total_count": 1
+      },
+      "scenario_seed": 20260830,
+      "target_cards_at_end": {
+        "0": {
+          "count": 865352,
+          "rate": 0.865352,
+          "wilson_95": [
+            0.8646815681006413,
+            0.8660196249408155
+          ]
+        },
+        "1": {
+          "count": 131591,
+          "rate": 0.131591,
+          "wilson_95": [
+            0.13092985783752925,
+            0.1322549726076031
+          ]
+        },
+        "2": {
+          "count": 3057,
+          "rate": 0.003057,
+          "wilson_95": [
+            0.002950691422620161,
+            0.003167126534854777
+          ]
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "count": 134648,
+        "rate": 0.134648,
+        "wilson_95": [
+          0.13398037505918453,
+          0.13531843189935877
+        ]
+      },
+      "target_ids_seen": {
+        "2": 918127,
+        "3": 81873
+      },
+      "trials": 1000000,
+      "unspent_target": {
+        "count": 134648,
+        "rate": 0.134648,
+        "wilson_95": [
+          0.13398037505918453,
+          0.13531843189935877
+        ]
+      }
+    },
+    "opening_target_3__kept_non_target_0": {
+      "exchange_target_hit": {
+        "count": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          4.235164736271502e-22,
+          3.841444063944942e-06
+        ]
+      },
+      "non_target_ids_seen": {
+        "4": 4824,
+        "5": 156705,
+        "6": 838471
+      },
+      "scenario": {
+        "kept_non_target_count": 0,
+        "opening_target_count": 3,
+        "returned_non_target_count": 1,
+        "returned_target_count": 2,
+        "returned_total_count": 3
+      },
+      "scenario_seed": 20260831,
+      "target_cards_at_end": {
+        "0": {
+          "count": 891008,
+          "rate": 0.891008,
+          "wilson_95": [
+            0.8903957153274955,
+            0.8916172806017835
+          ]
+        },
+        "1": {
+          "count": 107400,
+          "rate": 0.1074,
+          "wilson_95": [
+            0.10679466119193261,
+            0.1080083551099464
+          ]
+        },
+        "2": {
+          "count": 1592,
+          "rate": 0.001592,
+          "wilson_95": [
+            0.0015157512604014225,
+            0.0016720779525046232
+          ]
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "count": 108992,
+        "rate": 0.108992,
+        "wilson_95": [
+          0.10838271939821657,
+          0.10960428467250456
+        ]
+      },
+      "target_ids_seen": {
+        "3": 1000000
+      },
+      "trials": 1000000,
+      "unspent_target": {
+        "count": 108992,
+        "rate": 0.108992,
+        "wilson_95": [
+          0.10838271939821657,
+          0.10960428467250456
+        ]
+      }
+    },
+    "opening_target_3__kept_non_target_1": {
+      "exchange_target_hit": {
+        "count": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          4.235164736271502e-22,
+          3.841444063944942e-06
+        ]
+      },
+      "non_target_ids_seen": {
+        "3": 1565,
+        "4": 107825,
+        "5": 890610
+      },
+      "scenario": {
+        "kept_non_target_count": 1,
+        "opening_target_count": 3,
+        "returned_non_target_count": 0,
+        "returned_target_count": 2,
+        "returned_total_count": 2
+      },
+      "scenario_seed": 20260832,
+      "target_cards_at_end": {
+        "0": {
+          "count": 890610,
+          "rate": 0.89061,
+          "wilson_95": [
+            0.8899967393796883,
+            0.8912202596073803
+          ]
+        },
+        "1": {
+          "count": 107825,
+          "rate": 0.107825,
+          "wilson_95": [
+            0.10721860483123168,
+            0.1084344082054199
+          ]
+        },
+        "2": {
+          "count": 1565,
+          "rate": 0.001565,
+          "wilson_95": [
+            0.0014894155649233123,
+            0.0016444138554207127
+          ]
+        }
+      },
+      "target_drawn_through_turn_one": {
+        "count": 109390,
+        "rate": 0.10939,
+        "wilson_95": [
+          0.10877974039261978,
+          0.11000326062031185
+        ]
+      },
+      "target_ids_seen": {
+        "3": 1000000
+      },
+      "trials": 1000000,
+      "unspent_target": {
+        "count": 109390,
+        "rate": 0.10939,
+        "wilson_95": [
+          0.10877974039261978,
+          0.11000326062031185
+        ]
+      }
+    }
+  },
+  "package_version": "0.2.0",
+  "python_version": "3.13.1",
+  "scenario_count": 9,
+  "schema_version": "2",
+  "seed": 20260824,
+  "trials_per_scenario": 1000000
+}
