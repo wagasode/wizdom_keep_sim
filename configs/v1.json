@@ -1,0 +1,12 @@
+{
+  "schema_version": "1",
+  "model_id": "wisdom-keep-v1",
+  "deck_size": 40,
+  "target_card_copies": 3,
+  "opening_hand_size": 4,
+  "opening_target_counts": [1, 2, 3],
+  "kept_target_count": 1,
+  "kept_non_target_counts": [0, 1, 2, 3],
+  "normal_draws": 1,
+  "keep_effect_draws": 1
+}
